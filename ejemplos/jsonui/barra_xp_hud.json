@@ -1,0 +1,51 @@
+{
+  "namespace": "hud",
+
+  "full_progress_bar": {
+    "size": [ "120%c", 4 ],
+    "clip_pixelperfect": true
+  },
+
+  "xp_bar_vector": {
+    "type": "panel",
+    "size": [ 182, 5 ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [ 0, -28 ],
+    "layer": 30,
+    "controls": [
+      {
+        "track@xp_bar_vector_track": {}
+      },
+      {
+        "fill@xp_bar_vector_fill": {}
+      }
+    ]
+  },
+
+  "xp_bar_vector_track": {
+    "type": "image",
+    "texture": "textures/ui/Black",
+    "size": [ "100%", "100%" ],
+    "layer": 1,
+    "alpha": 0.55
+  },
+
+  "xp_bar_vector_fill": {
+    "type": "image",
+    "texture": "textures/ui/White",
+    "color": [ 0.32, 0.86, 0.35 ],
+    "size": [ "100% * #exp_progress", "100%" ],
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "layer": 2,
+    "bindings": [
+      {
+        "binding_name": "#exp_progress",
+        "binding_name_override": "#visible",
+        "binding_type": "global",
+        "binding_condition": "always"
+      }
+    ]
+  }
+}
