@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "XP Bar textures (ejemplo)",
+    "description": "Texturas de barra de XP cada 5% para usar con CustomForm.image() o JSON UI.",
+    "uuid": "9095f655-c27f-4ea8-b607-32c16b2a5748",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "bce36d2c-ffb2-41be-919f-d8eae5ff8338",
+      "version": [1, 0, 0]
+    }
+  ]
+}
